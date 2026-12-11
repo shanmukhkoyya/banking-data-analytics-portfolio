@@ -12,3 +12,16 @@ This check uses the prepared Excel workbook, supplied JSON, actual MySQL query C
 The validator does not contact MySQL, does not expose credentials, and does not change the original project artifacts. PBIX checks inspect report layout metadata only; refresh and visual interaction require Power BI Desktop. The live MySQL execution was separately observed on 10 December 2026.
 
 For the recorded local verification, see [validation evidence](RESULTS.md).
+
+## What a successful run checks
+
+| Check | Expected |
+|---|---|
+| Table and row counts | 11 tables / 79,815 prepared records |
+| CSV exports | 50 nonempty, rectangular outputs |
+| PBIX layout | 3 reports / six pages per report |
+| Reconciliation | 50 out of 50 matching business answers |
+
+Run with Python and the listed dependencies installed. Any assertion failure identifies a discrepancy; investigate rather than suppressing it. No live database credentials are required for this comparison.
+
+[Portfolio home](../README.md) · [Question index](../10_Project_Documentation/QUERY_INDEX.md)

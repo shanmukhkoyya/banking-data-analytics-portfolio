@@ -1,6 +1,6 @@
 ![Banking Analytics — end-to-end data analytics portfolio](assets/portfolio-banner.svg)
 
-# Banking Analytics | End-to-End Data Analysis
+# Banking Data Analytics Portfolio | End-to-End Case Study
 
 **Portfolio project by Koyya Shanmukh**  
 Excel · Power Query · MySQL · Python (Pandas, Matplotlib) · Power BI · DAX

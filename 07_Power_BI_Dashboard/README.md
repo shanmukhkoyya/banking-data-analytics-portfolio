@@ -1,24 +1,49 @@
-# Power BI and DAX
-Three six-page reports use the same banking model and 24 custom DAX measures. Each connects to a different source.
-| Report | Source |
-|---|---|
-| [Excel](Banking_Analytics_Dashboard.pbix) | Prepared Excel workbook |
-| [MySQL](Banking_Analytics_Dashboard_SQL.pbix) | Local banking_analytics database |
-| [Python](Banking_Analytics_Dashboard_Python_Setup.pbix) | Python-generated JSON |
+# 07 · Power BI | Interactive Reporting
 
-Open in Power BI Desktop. Update source settings or the PythonDataFile parameter for your environment before refreshing. No credentials are provided in this repository.
+**Banking Data Analytics Portfolio** · Koyya Shanmukh · Stage 7 of 10
+
+[Portfolio home](../README.md) · [Previous: MySQL](../06_SQL_Analysis/) · [Next: Python](../08_Python_Analysis/)
+
+---
+
+## Objective
+
+Translate the analytical model into six interactive reporting pages, allowing decision-makers to explore different areas of the banking business.
+
+## Report versions
+
+| Download | Source | Best use |
+|---|---|---|
+| [Excel-source dashboard](Banking_Analytics_Dashboard.pbix) | Prepared Excel workbook | First demonstration without a database |
+| [MySQL-source dashboard](Banking_Analytics_Dashboard_SQL.pbix) | Local MySQL database | Database-backed reporting |
+| [Python-source dashboard](Banking_Analytics_Dashboard_Python_Setup.pbix) | Python-generated JSON | Demonstrates Python-to-Power BI integration |
+
+Each version uses the same six report pages, 24 custom DAX measures and 18 model relationships, rather than representing three separate analyses.
 
 ## Report page guide
 
 | Page | Business focus |
 |---|---|
-| Banking Overview | Bank and branch coverage, customer segments, account status |
-| Customers & Accounts | Customer demographics and account performance |
+| Banking Overview | Banks, branches, customer segments and account status |
+| Customers & Accounts | Customer and account performance |
 | Transactions & Digital | Transaction reliability and digital payment channels |
-| Loans & Repayments | Loan products and collection performance |
-| Deposits & Expenses | Deposit portfolio and operating expenditure |
-| Monthly Financials | Income, expense and profit trends |
+| Loans & Repayments | Lending and payment collection |
+| Deposits & Expenses | Deposit portfolio and spending |
+| Monthly Financials | Income, expense and profitability trends |
 
-The three source-specific reports are alternative implementations of the same analysis, not three unrelated dashboards. Start with the Excel-source report for a workbook-based demonstration.
+## Open and refresh
 
-[Model data dictionary](../10_Project_Documentation/DATA_DICTIONARY.md) · [KPI definitions](../10_Project_Documentation/KPI_DEFINITIONS.md) · [Validation evidence](../validation/RESULTS.md)
+1. Open a PBIX file in Power BI Desktop.
+2. Update the appropriate source setting: Excel workbook path, MySQL server/database, or PythonDataFile JSON path.
+3. Refresh and check 15 banks, 100 branches, 5,000 customers and 7,500 accounts.
+4. Explore page visuals, filters and measures. Do not publish credentials.
+
+The Python-source report was refreshed and saved on 10 December. The repository validator checks all three report layouts (six pages each), not every live visual interaction or refresh.
+
+[Data dictionary](../10_Project_Documentation/DATA_DICTIONARY.md) · [KPI definitions](../10_Project_Documentation/KPI_DEFINITIONS.md)
+
+**Skills demonstrated:** Power BI, DAX, semantic modeling, data-source migration and dashboard storytelling.
+
+---
+
+[Portfolio home](../README.md) · [Previous: MySQL](../06_SQL_Analysis/) · [Next: Python](../08_Python_Analysis/)
