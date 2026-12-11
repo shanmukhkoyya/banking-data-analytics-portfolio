@@ -17,3 +17,9 @@ Run from this folder after the MySQL database is imported. Enter credentials loc
 ## Live MySQL dashboard
 
 ![MySQL Python dashboard](SQL_Python_Results/Banking_SQL_Python_Dashboard.webp)
+
+## Independent Pandas analysis
+
+![Pandas-generated dashboard](../assets/Banking_Pandas_Dashboard.png)
+
+[Validation results](../validation/RESULTS.md) · [Reproduce the SQL/Pandas reconciliation](../validation/README.md)

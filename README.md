@@ -1,11 +1,15 @@
+![Banking Analytics — end-to-end data analytics portfolio](assets/portfolio-banner.svg)
+
 # Banking Analytics | End-to-End Data Analysis
 
 **Portfolio project by Koyya Shanmukh**  
 Excel · Power Query · MySQL · Python (Pandas, Matplotlib) · Power BI · DAX
 
-An end-to-end banking analytics case study that transforms synthetic banking data into validated business insights, reproducible SQL/Python outputs and interactive Power BI reporting.
+**Business problem:** How can a banking management team monitor customer coverage, transaction reliability, lending performance, digital adoption and profitability using one consistent analytical dataset?
 
-[Read the final project report](09_Final_Report/Banking_Final_Project_Report.pdf) · [Explore the business questions](10_Project_Documentation/Banking_Business_Questions.pdf) · [Open the SQL analysis](06_SQL_Analysis/Banking_SQL_Analysis.sql)
+This case study builds an end-to-end solution from raw banking records through data quality checks, SQL and Python analysis, and interactive Power BI reporting.
+
+**Start here:** [Executive report](09_Final_Report/Banking_Final_Project_Report.pdf) · [Power BI dashboards](07_Power_BI_Dashboard/) · [50 business questions and results](10_Project_Documentation/QUERY_INDEX.md) · [Validation evidence](validation/RESULTS.md)
 
 ## Project at a glance
 
@@ -14,11 +18,13 @@ An end-to-end banking analytics case study that transforms synthetic banking dat
 | 11 source tables · 79,815 prepared records | 50 SQL and Pandas business questions | 49 Excel PivotTables · 31 charts |
 | 15 banks · 100 branches | 5,000 customers · 7,500 accounts | 3 Power BI reports · 6 pages each · 24 custom DAX measures |
 
-## MySQL + Python dashboard
+## Dashboard preview | MySQL + Python
 
 ![Six-panel banking analytics dashboard generated from live MySQL query results](08_Python_Analysis/SQL_Python_Results/Banking_SQL_Python_Dashboard.webp)
 
 The 50 SQL queries were executed successfully through Python against MySQL on 10 December 2026. The dashboard visualizes customer segments, transaction statuses, loan products, expenses, digital payments and monthly financials.
+
+[View the independently generated Pandas dashboard](assets/Banking_Pandas_Dashboard.png).
 
 ## Key findings and recommendations
 
@@ -54,6 +60,17 @@ flowchart TD
     K --> L
 ```
 
+## Verified analytical results
+
+| Check | Result |
+|---|---|
+| Prepared JSON schema and counts | 11 tables, 79,815 records |
+| Live MySQL result exports | 50/50 CSVs present and structurally valid |
+| SQL vs fresh Pandas outputs | **50/50 agree**, at documented SQL rounding precision |
+| Power BI packages | 3 reports, 6 pages each (layout checked) |
+
+[Run the validation](validation/) · [Data dictionary](10_Project_Documentation/DATA_DICTIONARY.md) · [KPI definitions](10_Project_Documentation/KPI_DEFINITIONS.md)
+
 ## Explore the project
 
 | Stage | Main deliverables |
@@ -85,6 +102,14 @@ python Banking_SQL_Python_Analysis.py --user python_user
 Use a local MySQL read-only account with access to the project database. Enter its password at the prompt; no password is stored in the script.
 
 4. Open the Power BI reports in Power BI Desktop. Update the Excel file path, MySQL server credentials or PythonDataFile JSON path as appropriate. Refresh to verify the main totals.
+
+## Skills demonstrated
+
+- Data profiling, cleaning, transformation and business-rule validation
+- Relational data modeling, SQL business analysis and MySQL connectivity
+- Pandas analysis, Matplotlib visualization and cross-tool reconciliation
+- Power BI semantic modeling, DAX measures and multi-page dashboard design
+- Business storytelling, actionable recommendations and reproducible documentation
 
 ## Data quality and limitations
 
