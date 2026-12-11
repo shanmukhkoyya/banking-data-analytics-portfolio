@@ -1,0 +1,6 @@
+﻿Transaction_Status,transaction_count,status_pct
+Success,23492,93.97
+Failed,904,3.62
+Reversed,459,1.84
+Pending,120,0.48
+Declined,25,0.1
